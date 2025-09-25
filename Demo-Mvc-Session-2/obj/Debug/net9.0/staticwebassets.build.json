@@ -1,0 +1,2742 @@
+{
+  "Version": 1,
+  "Hash": "AvveE/4gU0C42t0dNuZ2xhImCObdj7188I94B7wTQn0=",
+  "Source": "Demo-Mvc-Session-2",
+  "BasePath": "_content/Demo-Mvc-Session-2",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Demo-Mvc-Session-2\\wwwroot",
+      "Source": "Demo-Mvc-Session-2",
+      "ContentRoot": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\",
+      "BasePath": "_content/Demo-Mvc-Session-2",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\11w23e1esp-259makaqpv.gz",
+      "SourceId": "Demo-Mvc-Session-2",
+      "SourceType": "Discovered",
+      "ContentRoot": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Demo-Mvc-Session-2",
+      "RelativePath": "lib/bootstrap/js/bootstrap.bundle.min.js#[.{fingerprint=259makaqpv}]?.map.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.min.js.map",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "dr394jt5n3",
+      "Integrity": "t8Qpl1dealOCV2z3Tl/0ctbnXJMW4s0snex8OGIQdQo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Identity": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\56hoe73zom-evu8y4tl4x.gz",
+      "SourceId": "Demo-Mvc-Session-2",
+      "SourceType": "Discovered",
+      "ContentRoot": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Demo-Mvc-Session-2",
+      "RelativePath": "lib/bootstrap/css/bootstrap#[.{fingerprint=evu8y4tl4x}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "ae84j7s5gp",
+      "Integrity": "fo0Kcq4YcCG+W2yKe7Eeg0B2HGDPVtAKAYtWWfz6/HM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css"
+    },
+    {
+      "Identity": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\5eofuqda2v-wvublzrdv8.gz",
+      "SourceId": "Demo-Mvc-Session-2",
+      "SourceType": "Discovered",
+      "ContentRoot": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Demo-Mvc-Session-2",
+      "RelativePath": "lib/bootstrap/js/bootstrap.bundle.min#[.{fingerprint=wvublzrdv8}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.min.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "otkv1ea6nf",
+      "Integrity": "1MurB9UakdjLbZyPUachvBA8CnBQ7y7Qua2XaxYr7iA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Identity": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\5wxoq9jwmw-u6djazel9b.gz",
+      "SourceId": "Demo-Mvc-Session-2",
+      "SourceType": "Discovered",
+      "ContentRoot": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Demo-Mvc-Session-2",
+      "RelativePath": "lib/bootstrap/js/bootstrap.bundle.js#[.{fingerprint=u6djazel9b}]?.map.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.js.map",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "4cuwowsnc1",
+      "Integrity": "lHkwR2+sIRN2CUH7/BPmzSDJIHl2ykb8YgPLiQZTJ+8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Identity": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\h62ku8mk5d-b59oeg5zbp.gz",
+      "SourceId": "Demo-Mvc-Session-2",
+      "SourceType": "Discovered",
+      "ContentRoot": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Demo-Mvc-Session-2",
+      "RelativePath": "lib/bootstrap/css/bootstrap.css#[.{fingerprint=b59oeg5zbp}]?.map.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css.map",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "r1fbesfuma",
+      "Integrity": "EbFL1RCCsXmVkzftX1hsn11DuxLjZGg4VHJJpsTkvC0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css.map"
+    },
+    {
+      "Identity": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\j9musnh278-lhbtj9850u.gz",
+      "SourceId": "Demo-Mvc-Session-2",
+      "SourceType": "Discovered",
+      "ContentRoot": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Demo-Mvc-Session-2",
+      "RelativePath": "lib/bootstrap/js/bootstrap.bundle#[.{fingerprint=lhbtj9850u}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "syz2y17p1n",
+      "Integrity": "lNiu+GDBWa9UHmz6RhhW4ti052WtBJLuDbG44FKf+CI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Identity": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\kstkot41x8-8odm1nyag1.gz",
+      "SourceId": "Demo-Mvc-Session-2",
+      "SourceType": "Discovered",
+      "ContentRoot": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Demo-Mvc-Session-2",
+      "RelativePath": "lib/bootstrap/css/bootstrap.min.css#[.{fingerprint=8odm1nyag1}]?.map.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.min.css.map",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "j8oa3xnbvu",
+      "Integrity": "M9BxCjtE76dDbntu6rXg3SrGhXOipD7THt2T04Y074w=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Identity": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\uttafee92r-026e6kk7rh.gz",
+      "SourceId": "Demo-Mvc-Session-2",
+      "SourceType": "Discovered",
+      "ContentRoot": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Demo-Mvc-Session-2",
+      "RelativePath": "lib/bootstrap/css/bootstrap.min#[.{fingerprint=026e6kk7rh}]?.css.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.min.css",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "3lgvqbce5r",
+      "Integrity": "SfTMTJA7Vi26Ut8szPdRjPD8ErWy43a9KUBFwndFWao=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.min.css"
+    },
+    {
+      "Identity": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css",
+      "SourceId": "Demo-Mvc-Session-2",
+      "SourceType": "Discovered",
+      "ContentRoot": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\",
+      "BasePath": "_content/Demo-Mvc-Session-2",
+      "RelativePath": "lib/bootstrap/css/bootstrap#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "evu8y4tl4x",
+      "Integrity": "SlAge5VqSrlDZA7pkxGLVUo06WojJhz+WLmqGAenhJs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\css\\bootstrap.css"
+    },
+    {
+      "Identity": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css.map",
+      "SourceId": "Demo-Mvc-Session-2",
+      "SourceType": "Discovered",
+      "ContentRoot": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\",
+      "BasePath": "_content/Demo-Mvc-Session-2",
+      "RelativePath": "lib/bootstrap/css/bootstrap.css#[.{fingerprint}]?.map",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "b59oeg5zbp",
+      "Integrity": "sZ3QRO8el+S7RZdy5/yrNpUjoXCcrVbaoyoZ+qpVmW8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\css\\bootstrap.css.map"
+    },
+    {
+      "Identity": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.min.css",
+      "SourceId": "Demo-Mvc-Session-2",
+      "SourceType": "Discovered",
+      "ContentRoot": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\",
+      "BasePath": "_content/Demo-Mvc-Session-2",
+      "RelativePath": "lib/bootstrap/css/bootstrap.min#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "026e6kk7rh",
+      "Integrity": "2FMn2Zx6PuH5tdBQDRNwrOo60ts5wWPC9R8jK67b3t4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\css\\bootstrap.min.css"
+    },
+    {
+      "Identity": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.min.css.map",
+      "SourceId": "Demo-Mvc-Session-2",
+      "SourceType": "Discovered",
+      "ContentRoot": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\",
+      "BasePath": "_content/Demo-Mvc-Session-2",
+      "RelativePath": "lib/bootstrap/css/bootstrap.min.css#[.{fingerprint}]?.map",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8odm1nyag1",
+      "Integrity": "SBRPr2qg+zzSznSNlzAjj4iPSrcV8F2r0cmvLFZxmIo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Identity": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.js",
+      "SourceId": "Demo-Mvc-Session-2",
+      "SourceType": "Discovered",
+      "ContentRoot": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\",
+      "BasePath": "_content/Demo-Mvc-Session-2",
+      "RelativePath": "lib/bootstrap/js/bootstrap.bundle#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "lhbtj9850u",
+      "Integrity": "aVZjRM9XIr5RrLyQ/bJsJOsBzBwVP3OLFrL6h8zTtRA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Identity": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.js.map",
+      "SourceId": "Demo-Mvc-Session-2",
+      "SourceType": "Discovered",
+      "ContentRoot": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\",
+      "BasePath": "_content/Demo-Mvc-Session-2",
+      "RelativePath": "lib/bootstrap/js/bootstrap.bundle.js#[.{fingerprint}]?.map",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "u6djazel9b",
+      "Integrity": "hp+1aQ4GXdlOcFxoy4q9WpWn43QK+yTZwQ0RYylN9mg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Identity": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.min.js",
+      "SourceId": "Demo-Mvc-Session-2",
+      "SourceType": "Discovered",
+      "ContentRoot": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\",
+      "BasePath": "_content/Demo-Mvc-Session-2",
+      "RelativePath": "lib/bootstrap/js/bootstrap.bundle.min#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "wvublzrdv8",
+      "Integrity": "5P1JGBOIxI7FBAvT/mb1fCnI5n/NhQKzNUuW7Hq0fMc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Identity": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.min.js.map",
+      "SourceId": "Demo-Mvc-Session-2",
+      "SourceType": "Discovered",
+      "ContentRoot": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\",
+      "BasePath": "_content/Demo-Mvc-Session-2",
+      "RelativePath": "lib/bootstrap/js/bootstrap.bundle.min.js#[.{fingerprint}]?.map",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "259makaqpv",
+      "Integrity": "xhEj5YzApLZdc3ugcMSFkRs9vsbXuAK99mKDlavZwIs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.min.js.map"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "lib/bootstrap/css/bootstrap.css",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\56hoe73zom-evu8y4tl4x.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000029860551"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "33488"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fo0Kcq4YcCG+W2yKe7Eeg0B2HGDPVtAKAYtWWfz6/HM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"SlAge5VqSrlDZA7pkxGLVUo06WojJhz+WLmqGAenhJs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-SlAge5VqSrlDZA7pkxGLVUo06WojJhz+WLmqGAenhJs="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.css",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "280311"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SlAge5VqSrlDZA7pkxGLVUo06WojJhz+WLmqGAenhJs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-SlAge5VqSrlDZA7pkxGLVUo06WojJhz+WLmqGAenhJs="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.css.b59oeg5zbp.map",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\h62ku8mk5d-b59oeg5zbp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000008687720"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "115104"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EbFL1RCCsXmVkzftX1hsn11DuxLjZGg4VHJJpsTkvC0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"sZ3QRO8el+S7RZdy5/yrNpUjoXCcrVbaoyoZ+qpVmW8=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "b59oeg5zbp"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/css/bootstrap.css.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-sZ3QRO8el+S7RZdy5/yrNpUjoXCcrVbaoyoZ+qpVmW8="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.css.b59oeg5zbp.map",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "680938"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"sZ3QRO8el+S7RZdy5/yrNpUjoXCcrVbaoyoZ+qpVmW8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "b59oeg5zbp"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/css/bootstrap.css.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-sZ3QRO8el+S7RZdy5/yrNpUjoXCcrVbaoyoZ+qpVmW8="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.css.b59oeg5zbp.map.gz",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\h62ku8mk5d-b59oeg5zbp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "115104"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EbFL1RCCsXmVkzftX1hsn11DuxLjZGg4VHJJpsTkvC0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "b59oeg5zbp"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/css/bootstrap.css.map.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-EbFL1RCCsXmVkzftX1hsn11DuxLjZGg4VHJJpsTkvC0="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.css.gz",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\56hoe73zom-evu8y4tl4x.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "33488"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fo0Kcq4YcCG+W2yKe7Eeg0B2HGDPVtAKAYtWWfz6/HM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fo0Kcq4YcCG+W2yKe7Eeg0B2HGDPVtAKAYtWWfz6/HM="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.css.map",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\h62ku8mk5d-b59oeg5zbp.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000008687720"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "115104"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EbFL1RCCsXmVkzftX1hsn11DuxLjZGg4VHJJpsTkvC0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"sZ3QRO8el+S7RZdy5/yrNpUjoXCcrVbaoyoZ+qpVmW8=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-sZ3QRO8el+S7RZdy5/yrNpUjoXCcrVbaoyoZ+qpVmW8="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.css.map",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "680938"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"sZ3QRO8el+S7RZdy5/yrNpUjoXCcrVbaoyoZ+qpVmW8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-sZ3QRO8el+S7RZdy5/yrNpUjoXCcrVbaoyoZ+qpVmW8="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.css.map.gz",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\h62ku8mk5d-b59oeg5zbp.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "115104"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"EbFL1RCCsXmVkzftX1hsn11DuxLjZGg4VHJJpsTkvC0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-EbFL1RCCsXmVkzftX1hsn11DuxLjZGg4VHJJpsTkvC0="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.evu8y4tl4x.css",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\56hoe73zom-evu8y4tl4x.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000029860551"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "33488"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fo0Kcq4YcCG+W2yKe7Eeg0B2HGDPVtAKAYtWWfz6/HM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"SlAge5VqSrlDZA7pkxGLVUo06WojJhz+WLmqGAenhJs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "evu8y4tl4x"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/css/bootstrap.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-SlAge5VqSrlDZA7pkxGLVUo06WojJhz+WLmqGAenhJs="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.evu8y4tl4x.css",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "280311"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SlAge5VqSrlDZA7pkxGLVUo06WojJhz+WLmqGAenhJs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "evu8y4tl4x"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/css/bootstrap.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-SlAge5VqSrlDZA7pkxGLVUo06WojJhz+WLmqGAenhJs="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.evu8y4tl4x.css.gz",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\56hoe73zom-evu8y4tl4x.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "33488"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fo0Kcq4YcCG+W2yKe7Eeg0B2HGDPVtAKAYtWWfz6/HM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "evu8y4tl4x"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/css/bootstrap.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fo0Kcq4YcCG+W2yKe7Eeg0B2HGDPVtAKAYtWWfz6/HM="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.min.026e6kk7rh.css",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\uttafee92r-026e6kk7rh.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000032133676"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "31119"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SfTMTJA7Vi26Ut8szPdRjPD8ErWy43a9KUBFwndFWao=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"2FMn2Zx6PuH5tdBQDRNwrOo60ts5wWPC9R8jK67b3t4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "026e6kk7rh"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/css/bootstrap.min.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-2FMn2Zx6PuH5tdBQDRNwrOo60ts5wWPC9R8jK67b3t4="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.min.026e6kk7rh.css",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.min.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "232111"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2FMn2Zx6PuH5tdBQDRNwrOo60ts5wWPC9R8jK67b3t4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "026e6kk7rh"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/css/bootstrap.min.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-2FMn2Zx6PuH5tdBQDRNwrOo60ts5wWPC9R8jK67b3t4="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.min.026e6kk7rh.css.gz",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\uttafee92r-026e6kk7rh.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "31119"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SfTMTJA7Vi26Ut8szPdRjPD8ErWy43a9KUBFwndFWao=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "026e6kk7rh"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/css/bootstrap.min.css.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-SfTMTJA7Vi26Ut8szPdRjPD8ErWy43a9KUBFwndFWao="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.min.css",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\uttafee92r-026e6kk7rh.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000032133676"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "31119"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SfTMTJA7Vi26Ut8szPdRjPD8ErWy43a9KUBFwndFWao=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"2FMn2Zx6PuH5tdBQDRNwrOo60ts5wWPC9R8jK67b3t4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-2FMn2Zx6PuH5tdBQDRNwrOo60ts5wWPC9R8jK67b3t4="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.min.css",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.min.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "232111"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2FMn2Zx6PuH5tdBQDRNwrOo60ts5wWPC9R8jK67b3t4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-2FMn2Zx6PuH5tdBQDRNwrOo60ts5wWPC9R8jK67b3t4="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.min.css.8odm1nyag1.map",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\kstkot41x8-8odm1nyag1.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000010863661"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "92049"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"M9BxCjtE76dDbntu6rXg3SrGhXOipD7THt2T04Y074w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"SBRPr2qg+zzSznSNlzAjj4iPSrcV8F2r0cmvLFZxmIo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8odm1nyag1"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/css/bootstrap.min.css.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-SBRPr2qg+zzSznSNlzAjj4iPSrcV8F2r0cmvLFZxmIo="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.min.css.8odm1nyag1.map",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.min.css.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "590038"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SBRPr2qg+zzSznSNlzAjj4iPSrcV8F2r0cmvLFZxmIo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8odm1nyag1"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/css/bootstrap.min.css.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-SBRPr2qg+zzSznSNlzAjj4iPSrcV8F2r0cmvLFZxmIo="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.min.css.8odm1nyag1.map.gz",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\kstkot41x8-8odm1nyag1.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "92049"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"M9BxCjtE76dDbntu6rXg3SrGhXOipD7THt2T04Y074w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8odm1nyag1"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/css/bootstrap.min.css.map.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-M9BxCjtE76dDbntu6rXg3SrGhXOipD7THt2T04Y074w="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.min.css.gz",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\uttafee92r-026e6kk7rh.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "31119"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SfTMTJA7Vi26Ut8szPdRjPD8ErWy43a9KUBFwndFWao=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-SfTMTJA7Vi26Ut8szPdRjPD8ErWy43a9KUBFwndFWao="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.min.css.map",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\kstkot41x8-8odm1nyag1.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000010863661"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "92049"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"M9BxCjtE76dDbntu6rXg3SrGhXOipD7THt2T04Y074w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"SBRPr2qg+zzSznSNlzAjj4iPSrcV8F2r0cmvLFZxmIo=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-SBRPr2qg+zzSznSNlzAjj4iPSrcV8F2r0cmvLFZxmIo="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.min.css.map",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\css\\bootstrap.min.css.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "590038"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"SBRPr2qg+zzSznSNlzAjj4iPSrcV8F2r0cmvLFZxmIo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-SBRPr2qg+zzSznSNlzAjj4iPSrcV8F2r0cmvLFZxmIo="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/css/bootstrap.min.css.map.gz",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\kstkot41x8-8odm1nyag1.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "92049"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"M9BxCjtE76dDbntu6rXg3SrGhXOipD7THt2T04Y074w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-M9BxCjtE76dDbntu6rXg3SrGhXOipD7THt2T04Y074w="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.js",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\j9musnh278-lhbtj9850u.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000022498706"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "44446"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lNiu+GDBWa9UHmz6RhhW4ti052WtBJLuDbG44FKf+CI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"aVZjRM9XIr5RrLyQ/bJsJOsBzBwVP3OLFrL6h8zTtRA=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-aVZjRM9XIr5RrLyQ/bJsJOsBzBwVP3OLFrL6h8zTtRA="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.js",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "207836"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aVZjRM9XIr5RrLyQ/bJsJOsBzBwVP3OLFrL6h8zTtRA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-aVZjRM9XIr5RrLyQ/bJsJOsBzBwVP3OLFrL6h8zTtRA="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.js.gz",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\j9musnh278-lhbtj9850u.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "44446"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lNiu+GDBWa9UHmz6RhhW4ti052WtBJLuDbG44FKf+CI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lNiu+GDBWa9UHmz6RhhW4ti052WtBJLuDbG44FKf+CI="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.js.map",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\5wxoq9jwmw-u6djazel9b.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000010992152"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "90973"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lHkwR2+sIRN2CUH7/BPmzSDJIHl2ykb8YgPLiQZTJ+8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"hp+1aQ4GXdlOcFxoy4q9WpWn43QK+yTZwQ0RYylN9mg=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hp+1aQ4GXdlOcFxoy4q9WpWn43QK+yTZwQ0RYylN9mg="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.js.map",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "431870"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hp+1aQ4GXdlOcFxoy4q9WpWn43QK+yTZwQ0RYylN9mg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hp+1aQ4GXdlOcFxoy4q9WpWn43QK+yTZwQ0RYylN9mg="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.js.map.gz",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\5wxoq9jwmw-u6djazel9b.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "90973"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lHkwR2+sIRN2CUH7/BPmzSDJIHl2ykb8YgPLiQZTJ+8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lHkwR2+sIRN2CUH7/BPmzSDJIHl2ykb8YgPLiQZTJ+8="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.js.u6djazel9b.map",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\5wxoq9jwmw-u6djazel9b.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000010992152"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "90973"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lHkwR2+sIRN2CUH7/BPmzSDJIHl2ykb8YgPLiQZTJ+8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"hp+1aQ4GXdlOcFxoy4q9WpWn43QK+yTZwQ0RYylN9mg=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "u6djazel9b"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/js/bootstrap.bundle.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hp+1aQ4GXdlOcFxoy4q9WpWn43QK+yTZwQ0RYylN9mg="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.js.u6djazel9b.map",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "431870"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hp+1aQ4GXdlOcFxoy4q9WpWn43QK+yTZwQ0RYylN9mg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "u6djazel9b"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/js/bootstrap.bundle.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hp+1aQ4GXdlOcFxoy4q9WpWn43QK+yTZwQ0RYylN9mg="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.js.u6djazel9b.map.gz",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\5wxoq9jwmw-u6djazel9b.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "90973"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lHkwR2+sIRN2CUH7/BPmzSDJIHl2ykb8YgPLiQZTJ+8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "u6djazel9b"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/js/bootstrap.bundle.js.map.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lHkwR2+sIRN2CUH7/BPmzSDJIHl2ykb8YgPLiQZTJ+8="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.lhbtj9850u.js",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\j9musnh278-lhbtj9850u.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000022498706"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "44446"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lNiu+GDBWa9UHmz6RhhW4ti052WtBJLuDbG44FKf+CI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"aVZjRM9XIr5RrLyQ/bJsJOsBzBwVP3OLFrL6h8zTtRA=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lhbtj9850u"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/js/bootstrap.bundle.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-aVZjRM9XIr5RrLyQ/bJsJOsBzBwVP3OLFrL6h8zTtRA="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.lhbtj9850u.js",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "207836"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"aVZjRM9XIr5RrLyQ/bJsJOsBzBwVP3OLFrL6h8zTtRA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lhbtj9850u"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/js/bootstrap.bundle.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-aVZjRM9XIr5RrLyQ/bJsJOsBzBwVP3OLFrL6h8zTtRA="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.lhbtj9850u.js.gz",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\j9musnh278-lhbtj9850u.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "44446"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lNiu+GDBWa9UHmz6RhhW4ti052WtBJLuDbG44FKf+CI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "lhbtj9850u"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/js/bootstrap.bundle.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lNiu+GDBWa9UHmz6RhhW4ti052WtBJLuDbG44FKf+CI="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.min.js",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\5eofuqda2v-wvublzrdv8.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000041990342"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23814"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1MurB9UakdjLbZyPUachvBA8CnBQ7y7Qua2XaxYr7iA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"5P1JGBOIxI7FBAvT/mb1fCnI5n/NhQKzNUuW7Hq0fMc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5P1JGBOIxI7FBAvT/mb1fCnI5n/NhQKzNUuW7Hq0fMc="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.min.js",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "80496"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5P1JGBOIxI7FBAvT/mb1fCnI5n/NhQKzNUuW7Hq0fMc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-5P1JGBOIxI7FBAvT/mb1fCnI5n/NhQKzNUuW7Hq0fMc="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.min.js.259makaqpv.map",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\11w23e1esp-259makaqpv.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000011578228"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "86368"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"t8Qpl1dealOCV2z3Tl/0ctbnXJMW4s0snex8OGIQdQo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"xhEj5YzApLZdc3ugcMSFkRs9vsbXuAK99mKDlavZwIs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "259makaqpv"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/js/bootstrap.bundle.min.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xhEj5YzApLZdc3ugcMSFkRs9vsbXuAK99mKDlavZwIs="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.min.js.259makaqpv.map",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.min.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "332111"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xhEj5YzApLZdc3ugcMSFkRs9vsbXuAK99mKDlavZwIs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "259makaqpv"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/js/bootstrap.bundle.min.js.map"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xhEj5YzApLZdc3ugcMSFkRs9vsbXuAK99mKDlavZwIs="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.min.js.259makaqpv.map.gz",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\11w23e1esp-259makaqpv.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "86368"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"t8Qpl1dealOCV2z3Tl/0ctbnXJMW4s0snex8OGIQdQo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "259makaqpv"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/js/bootstrap.bundle.min.js.map.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-t8Qpl1dealOCV2z3Tl/0ctbnXJMW4s0snex8OGIQdQo="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.min.js.gz",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\5eofuqda2v-wvublzrdv8.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23814"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1MurB9UakdjLbZyPUachvBA8CnBQ7y7Qua2XaxYr7iA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1MurB9UakdjLbZyPUachvBA8CnBQ7y7Qua2XaxYr7iA="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.min.js.map",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\11w23e1esp-259makaqpv.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000011578228"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "86368"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"t8Qpl1dealOCV2z3Tl/0ctbnXJMW4s0snex8OGIQdQo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"xhEj5YzApLZdc3ugcMSFkRs9vsbXuAK99mKDlavZwIs=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xhEj5YzApLZdc3ugcMSFkRs9vsbXuAK99mKDlavZwIs="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.min.js.map",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.min.js.map",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "332111"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xhEj5YzApLZdc3ugcMSFkRs9vsbXuAK99mKDlavZwIs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xhEj5YzApLZdc3ugcMSFkRs9vsbXuAK99mKDlavZwIs="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.min.js.map.gz",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\11w23e1esp-259makaqpv.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "86368"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/plain"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"t8Qpl1dealOCV2z3Tl/0ctbnXJMW4s0snex8OGIQdQo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-t8Qpl1dealOCV2z3Tl/0ctbnXJMW4s0snex8OGIQdQo="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.min.wvublzrdv8.js",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\5eofuqda2v-wvublzrdv8.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000041990342"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23814"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1MurB9UakdjLbZyPUachvBA8CnBQ7y7Qua2XaxYr7iA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"5P1JGBOIxI7FBAvT/mb1fCnI5n/NhQKzNUuW7Hq0fMc=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "wvublzrdv8"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/js/bootstrap.bundle.min.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5P1JGBOIxI7FBAvT/mb1fCnI5n/NhQKzNUuW7Hq0fMc="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.min.wvublzrdv8.js",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\wwwroot\\lib\\bootstrap\\js\\bootstrap.bundle.min.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "80496"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"5P1JGBOIxI7FBAvT/mb1fCnI5n/NhQKzNUuW7Hq0fMc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "wvublzrdv8"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/js/bootstrap.bundle.min.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-5P1JGBOIxI7FBAvT/mb1fCnI5n/NhQKzNUuW7Hq0fMc="
+        }
+      ]
+    },
+    {
+      "Route": "lib/bootstrap/js/bootstrap.bundle.min.wvublzrdv8.js.gz",
+      "AssetFile": "I:\\vs projects c#\\project-2\\Demo-Mvc-Session-2\\Demo-Mvc-Session-2\\obj\\Debug\\net9.0\\compressed\\5eofuqda2v-wvublzrdv8.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23814"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1MurB9UakdjLbZyPUachvBA8CnBQ7y7Qua2XaxYr7iA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 25 Sep 2025 18:59:34 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "wvublzrdv8"
+        },
+        {
+          "Name": "label",
+          "Value": "lib/bootstrap/js/bootstrap.bundle.min.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1MurB9UakdjLbZyPUachvBA8CnBQ7y7Qua2XaxYr7iA="
+        }
+      ]
+    }
+  ]
+}

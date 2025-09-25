@@ -1,0 +1,16 @@
+I:\vs projects c#\project-2\Demo-Mvc-Session-2\Demo-Mvc-Session-2\wwwroot\lib\bootstrap\js\bootstrap.bundle.min.js.map
+I:\vs projects c#\project-2\Demo-Mvc-Session-2\Demo-Mvc-Session-2\wwwroot\lib\bootstrap\css\bootstrap.css
+I:\vs projects c#\project-2\Demo-Mvc-Session-2\Demo-Mvc-Session-2\wwwroot\lib\bootstrap\js\bootstrap.bundle.min.js
+I:\vs projects c#\project-2\Demo-Mvc-Session-2\Demo-Mvc-Session-2\wwwroot\lib\bootstrap\js\bootstrap.bundle.js.map
+I:\vs projects c#\project-2\Demo-Mvc-Session-2\Demo-Mvc-Session-2\wwwroot\lib\bootstrap\css\bootstrap.css.map
+I:\vs projects c#\project-2\Demo-Mvc-Session-2\Demo-Mvc-Session-2\wwwroot\lib\bootstrap\js\bootstrap.bundle.js
+I:\vs projects c#\project-2\Demo-Mvc-Session-2\Demo-Mvc-Session-2\wwwroot\lib\bootstrap\css\bootstrap.min.css.map
+I:\vs projects c#\project-2\Demo-Mvc-Session-2\Demo-Mvc-Session-2\wwwroot\lib\bootstrap\css\bootstrap.min.css
+wwwroot\lib\bootstrap\css\bootstrap.css
+wwwroot\lib\bootstrap\css\bootstrap.css.map
+wwwroot\lib\bootstrap\css\bootstrap.min.css
+wwwroot\lib\bootstrap\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\js\bootstrap.bundle.min.js.map
