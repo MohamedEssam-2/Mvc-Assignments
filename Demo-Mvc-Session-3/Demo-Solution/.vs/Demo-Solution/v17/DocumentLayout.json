@@ -1,29 +1,33 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "I:\\vs projects c#\\project-2\\Demo-Solution\\",
+  "WorkspaceRootPath": "I:\\Downloads\\cmder\\Mvc-Assignments\\Demo-Mvc-Session-3\\Demo-Solution\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\vs projects c#\\project-2\\demo-solution\\demo.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3416B043-CA0B-4814-A885-328889C0CB92}|Demo-DAL\\Demo-DAL.csproj|i:\\downloads\\cmder\\mvc-assignments\\demo-mvc-session-3\\demo-solution\\demo-dal\\data\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3416B043-CA0B-4814-A885-328889C0CB92}|Demo-DAL\\Demo-DAL.csproj|solutionrelative:demo-dal\\data\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\downloads\\cmder\\mvc-assignments\\demo-mvc-session-3\\demo-solution\\demo.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\vs projects c#\\project-2\\demo-solution\\demo.pl\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\downloads\\cmder\\mvc-assignments\\demo-mvc-session-3\\demo-solution\\demo.pl\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\vs projects c#\\project-2\\demo-solution\\demo.pl\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\downloads\\cmder\\mvc-assignments\\demo-mvc-session-3\\demo-solution\\demo.pl\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\vs projects c#\\project-2\\demo-solution\\demo.pl\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\downloads\\cmder\\mvc-assignments\\demo-mvc-session-3\\demo-solution\\demo.pl\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\vs projects c#\\project-2\\demo-solution\\demo.pl\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\downloads\\cmder\\mvc-assignments\\demo-mvc-session-3\\demo-solution\\demo.pl\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\vs projects c#\\project-2\\demo-solution\\demo.pl\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\downloads\\cmder\\mvc-assignments\\demo-mvc-session-3\\demo-solution\\demo.pl\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -34,67 +38,76 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-Solution\\Demo.PL\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Demo.PL\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-Solution\\Demo.PL\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Demo.PL\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-28T23:34:48.514Z",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "I:\\Downloads\\cmder\\Mvc-Assignments\\Demo-Mvc-Session-3\\Demo-Solution\\Demo-DAL\\Data\\Context\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Demo-DAL\\Data\\Context\\ApplicationDbContext.cs",
+              "ToolTip": "I:\\Downloads\\cmder\\Mvc-Assignments\\Demo-Mvc-Session-3\\Demo-Solution\\Demo-DAL\\Data\\Context\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Demo-DAL\\Data\\Context\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T20:10:03.695Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-Solution\\Demo.PL\\Views\\_ViewImports.cshtml",
-              "RelativeDocumentMoniker": "Demo.PL\\Views\\_ViewImports.cshtml",
-              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-Solution\\Demo.PL\\Views\\_ViewImports.cshtml",
-              "RelativeToolTip": "Demo.PL\\Views\\_ViewImports.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "I:\\Downloads\\cmder\\Mvc-Assignments\\Demo-Mvc-Session-3\\Demo-Solution\\Demo.PL\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Demo.PL\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "I:\\Downloads\\cmder\\Mvc-Assignments\\Demo-Mvc-Session-3\\Demo-Solution\\Demo.PL\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Demo.PL\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-28T23:34:36.098Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-28T23:34:48.514Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "_ViewStart.cshtml",
-              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-Solution\\Demo.PL\\Views\\_ViewStart.cshtml",
-              "RelativeDocumentMoniker": "Demo.PL\\Views\\_ViewStart.cshtml",
-              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-Solution\\Demo.PL\\Views\\_ViewStart.cshtml",
-              "RelativeToolTip": "Demo.PL\\Views\\_ViewStart.cshtml",
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "I:\\Downloads\\cmder\\Mvc-Assignments\\Demo-Mvc-Session-3\\Demo-Solution\\Demo.PL\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Demo.PL\\Views\\_ViewImports.cshtml",
+              "ToolTip": "I:\\Downloads\\cmder\\Mvc-Assignments\\Demo-Mvc-Session-3\\Demo-Solution\\Demo.PL\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Demo.PL\\Views\\_ViewImports.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-28T23:34:33.686Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-28T23:34:36.098Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "ErrorViewModel.cs",
-              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-Solution\\Demo.PL\\Models\\ErrorViewModel.cs",
-              "RelativeDocumentMoniker": "Demo.PL\\Models\\ErrorViewModel.cs",
-              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-Solution\\Demo.PL\\Models\\ErrorViewModel.cs",
-              "RelativeToolTip": "Demo.PL\\Models\\ErrorViewModel.cs",
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "I:\\Downloads\\cmder\\Mvc-Assignments\\Demo-Mvc-Session-3\\Demo-Solution\\Demo.PL\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Demo.PL\\Views\\_ViewStart.cshtml",
+              "ToolTip": "I:\\Downloads\\cmder\\Mvc-Assignments\\Demo-Mvc-Session-3\\Demo-Solution\\Demo.PL\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Demo.PL\\Views\\_ViewStart.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-28T23:32:50.41Z",
-              "EditorCaption": ""
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-28T23:34:33.686Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "I:\\Downloads\\cmder\\Mvc-Assignments\\Demo-Mvc-Session-3\\Demo-Solution\\Demo.PL\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Demo.PL\\Models\\ErrorViewModel.cs",
+              "ToolTip": "I:\\Downloads\\cmder\\Mvc-Assignments\\Demo-Mvc-Session-3\\Demo-Solution\\Demo.PL\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Demo.PL\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T23:32:50.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-Solution\\Demo.PL\\Program.cs",
+              "DocumentMoniker": "I:\\Downloads\\cmder\\Mvc-Assignments\\Demo-Mvc-Session-3\\Demo-Solution\\Demo.PL\\Program.cs",
               "RelativeDocumentMoniker": "Demo.PL\\Program.cs",
-              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-Solution\\Demo.PL\\Program.cs",
+              "ToolTip": "I:\\Downloads\\cmder\\Mvc-Assignments\\Demo-Mvc-Session-3\\Demo-Solution\\Demo.PL\\Program.cs",
               "RelativeToolTip": "Demo.PL\\Program.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAgwBkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -103,16 +116,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "HomeController.cs",
-              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-Solution\\Demo.PL\\Controllers\\HomeController.cs",
+              "DocumentMoniker": "I:\\Downloads\\cmder\\Mvc-Assignments\\Demo-Mvc-Session-3\\Demo-Solution\\Demo.PL\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "Demo.PL\\Controllers\\HomeController.cs",
-              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-Solution\\Demo.PL\\Controllers\\HomeController.cs",
+              "ToolTip": "I:\\Downloads\\cmder\\Mvc-Assignments\\Demo-Mvc-Session-3\\Demo-Solution\\Demo.PL\\Controllers\\HomeController.cs",
               "RelativeToolTip": "Demo.PL\\Controllers\\HomeController.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-28T23:29:46.13Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-28T23:29:46.13Z"
             }
           ]
         }
