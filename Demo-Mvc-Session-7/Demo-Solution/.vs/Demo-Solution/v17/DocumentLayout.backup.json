@@ -1,0 +1,230 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{87519E96-3713-47ED-B971-6A3E4ECE877A}|Demo-BLL\\Demo-BLL.csproj|i:\\vs projects c#\\project-2\\demo-session-6\\demo-solution\\demo-bll\\dtos\\employeedto\\employeedetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87519E96-3713-47ED-B971-6A3E4ECE877A}|Demo-BLL\\Demo-BLL.csproj|solutionrelative:demo-bll\\dtos\\employeedto\\employeedetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\vs projects c#\\project-2\\demo-session-6\\demo-solution\\demo.pl\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\vs projects c#\\project-2\\demo-session-6\\demo-solution\\demo.pl\\viewmodels\\employeeviewmodel\\employeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\viewmodels\\employeeviewmodel\\employeeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\vs projects c#\\project-2\\demo-session-6\\demo-solution\\demo.pl\\viewmodels\\departmentvewmodel\\departmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\viewmodels\\departmentvewmodel\\departmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87519E96-3713-47ED-B971-6A3E4ECE877A}|Demo-BLL\\Demo-BLL.csproj|i:\\vs projects c#\\project-2\\demo-session-6\\demo-solution\\demo-bll\\services\\classes\\employee_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87519E96-3713-47ED-B971-6A3E4ECE877A}|Demo-BLL\\Demo-BLL.csproj|solutionrelative:demo-bll\\services\\classes\\employee_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\vs projects c#\\project-2\\demo-session-6\\demo-solution\\demo.pl\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87519E96-3713-47ED-B971-6A3E4ECE877A}|Demo-BLL\\Demo-BLL.csproj|i:\\vs projects c#\\project-2\\demo-session-6\\demo-solution\\demo-bll\\profiles\\mapping_profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87519E96-3713-47ED-B971-6A3E4ECE877A}|Demo-BLL\\Demo-BLL.csproj|solutionrelative:demo-bll\\profiles\\mapping_profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\vs projects c#\\project-2\\demo-session-6\\demo-solution\\demo.pl\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\vs projects c#\\project-2\\demo-session-6\\demo-solution\\demo.pl\\views\\employee\\employee partail views\\_createeditemppartialview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\views\\employee\\employee partail views\\_createeditemppartialview.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|i:\\vs projects c#\\project-2\\demo-session-6\\demo-solution\\demo.pl\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D44B4D92-D573-4ECA-825D-0EA0CCB2ABC0}|Demo.PL\\Demo.PL.csproj|solutionrelative:demo.pl\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3416B043-CA0B-4814-A885-328889C0CB92}|Demo-DAL\\Demo-DAL.csproj|i:\\vs projects c#\\project-2\\demo-session-6\\demo-solution\\demo-dal\\data\\repositories\\interfaces\\igeneric_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3416B043-CA0B-4814-A885-328889C0CB92}|Demo-DAL\\Demo-DAL.csproj|solutionrelative:demo-dal\\data\\repositories\\interfaces\\igeneric_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3416B043-CA0B-4814-A885-328889C0CB92}|Demo-DAL\\Demo-DAL.csproj|i:\\vs projects c#\\project-2\\demo-session-6\\demo-solution\\demo-dal\\data\\repositories\\classes\\generic_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3416B043-CA0B-4814-A885-328889C0CB92}|Demo-DAL\\Demo-DAL.csproj|solutionrelative:demo-dal\\data\\repositories\\classes\\generic_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IGeneric_Repository.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo-DAL\\Data\\Repositories\\Interfaces\\IGeneric_Repository.cs",
+              "RelativeDocumentMoniker": "Demo-DAL\\Data\\Repositories\\Interfaces\\IGeneric_Repository.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo-DAL\\Data\\Repositories\\Interfaces\\IGeneric_Repository.cs",
+              "RelativeToolTip": "Demo-DAL\\Data\\Repositories\\Interfaces\\IGeneric_Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T21:54:04.515Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Generic_Repository.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo-DAL\\Data\\Repositories\\Classes\\Generic_Repository.cs",
+              "RelativeDocumentMoniker": "Demo-DAL\\Data\\Repositories\\Classes\\Generic_Repository.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo-DAL\\Data\\Repositories\\Classes\\Generic_Repository.cs",
+              "RelativeToolTip": "Demo-DAL\\Data\\Repositories\\Classes\\Generic_Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T21:54:32.883Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee_Service.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo-BLL\\Services\\Classes\\Employee_Service.cs",
+              "RelativeDocumentMoniker": "Demo-BLL\\Services\\Classes\\Employee_Service.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo-BLL\\Services\\Classes\\Employee_Service.cs",
+              "RelativeToolTip": "Demo-BLL\\Services\\Classes\\Employee_Service.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAD4v2kAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T01:24:43.179Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo.PL\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Demo.PL\\Controllers\\EmployeeController.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo.PL\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Demo.PL\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAADwv50AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T20:35:55.941Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo.PL\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "Demo.PL\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo.PL\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "Demo.PL\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T18:34:31.923Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Mapping_Profile.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo-BLL\\Profiles\\Mapping_Profile.cs",
+              "RelativeDocumentMoniker": "Demo-BLL\\Profiles\\Mapping_Profile.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo-BLL\\Profiles\\Mapping_Profile.cs",
+              "RelativeToolTip": "Demo-BLL\\Profiles\\Mapping_Profile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T22:16:47.194Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepartmentViewModel.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo.PL\\ViewModels\\DepartmentVewModel\\DepartmentViewModel.cs",
+              "RelativeDocumentMoniker": "Demo.PL\\ViewModels\\DepartmentVewModel\\DepartmentViewModel.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo.PL\\ViewModels\\DepartmentVewModel\\DepartmentViewModel.cs",
+              "RelativeToolTip": "Demo.PL\\ViewModels\\DepartmentVewModel\\DepartmentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T22:47:15.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeDetailsDto.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo-BLL\\DTOs\\EmployeeDto\\EmployeeDetailsDto.cs",
+              "RelativeDocumentMoniker": "Demo-BLL\\DTOs\\EmployeeDto\\EmployeeDetailsDto.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo-BLL\\DTOs\\EmployeeDto\\EmployeeDetailsDto.cs",
+              "RelativeToolTip": "Demo-BLL\\DTOs\\EmployeeDto\\EmployeeDetailsDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowBoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T22:14:56.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeViewModel.cs",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo.PL\\ViewModels\\EmployeeViewModel\\EmployeeViewModel.cs",
+              "RelativeDocumentMoniker": "Demo.PL\\ViewModels\\EmployeeViewModel\\EmployeeViewModel.cs",
+              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo.PL\\ViewModels\\EmployeeViewModel\\EmployeeViewModel.cs",
+              "RelativeToolTip": "Demo.PL\\ViewModels\\EmployeeViewModel\\EmployeeViewModel.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAEwCEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T20:55:35.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo.PL\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Demo.PL\\Views\\_ViewImports.cshtml",
+              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo.PL\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Demo.PL\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T21:20:25.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_CreateEditEmpPartialView.cshtml",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo.PL\\Views\\Employee\\Employee Partail Views\\_CreateEditEmpPartialView.cshtml",
+              "RelativeDocumentMoniker": "Demo.PL\\Views\\Employee\\Employee Partail Views\\_CreateEditEmpPartialView.cshtml",
+              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo.PL\\Views\\Employee\\Employee Partail Views\\_CreateEditEmpPartialView.cshtml",
+              "RelativeToolTip": "Demo.PL\\Views\\Employee\\Employee Partail Views\\_CreateEditEmpPartialView.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T20:54:12.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo.PL\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "Demo.PL\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "I:\\vs projects c#\\project-2\\Demo-session-6\\Demo-Solution\\Demo.PL\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "Demo.PL\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T20:54:32.106Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
